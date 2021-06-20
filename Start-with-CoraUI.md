@@ -56,13 +56,13 @@ if everything went well, you should have this [result](https://prnt.sc/149nqrq)
 * **To create a Button** : 
 In the [buttons](https://prnt.sc/149knio) array
 
-Images : A [simple button](https://prnt.sc/149lh93) and [a "full" button](https://prnt.sc/149lnqb)
+Images : A [simple button](https://prnt.sc/149lh93) and [a "full" button](https://prnt.sc/164734m)
 ```ts
 // Simple button :
 { name: 'Simple button', onClick: () => console.log("Simple Button !")},
 
 // A "Full" Button
-{ name: 'Button', description: "My description !", rightText: "Hey !", onClick: () => {
+{ name: 'Button', description: "My description !", rightText: "Hey !", backgroundColor: [255, 0, 0], onClick: () => {
      console.log("Hey")
 }},
 
