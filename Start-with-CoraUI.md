@@ -8,6 +8,7 @@ This library is for FiveM only, it can be used in [Lua](https://github.com/hoyam
 
 **Here are the instructions to download and prepare the menu on windows !**
 
+(step by step)
 ```sh
 git clone https://github.com/hoyame/FiveM-CoraUI
 
